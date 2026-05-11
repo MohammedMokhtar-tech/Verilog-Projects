@@ -1,0 +1,13 @@
+# vsim -do "add wave -position insertpoint sim:/bcd_ripple_counter_tb/*; run -all" work.bcd_ripple_counter_tb 
+# Start time: 13:41:13 on May 11,2026
+# Loading work.bcd_ripple_counter_tb
+# Loading work.bcd_ripple_counter
+# Loading work.jk_ff
+# add wave -position insertpoint sim:/bcd_ripple_counter_tb/*
+#  run -all
+# BCD Counter working correctly
+# ** Note: $stop    : bcd_ripple_counter_tb.v(21)
+#    Time: 165 ns  Iteration: 0  Instance: /bcd_ripple_counter_tb
+# Break in Module bcd_ripple_counter_tb at bcd_ripple_counter_tb.v line 21
+# End time: 14:18:19 on May 11,2026, Elapsed time: 0:37:06
+# Errors: 0, Warnings: 0

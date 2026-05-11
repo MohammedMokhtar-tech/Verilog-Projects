@@ -1,0 +1,6 @@
+module NOT_GAT (
+input A ,B ,
+output C 
+);
+not (C,A,B);
+endmodule

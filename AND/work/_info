@@ -1,0 +1,54 @@
+m255
+K4
+z2
+13
+!s112 1.1
+!i10d 8192
+!i10e 25
+!i10f 100
+cModel Technology
+dC:/intelFPGA/18.1
+vAND_GATE
+!s110 1772137924
+!i10b 1
+!s100 kgU`kacj??7L;:I[6[ELW3
+I5ZnJ[bX@d<jW[gNS3ldTF2
+Z0 VDg1SIo80bB@j0V0VzS_@n1
+Z1 dD:/modelsim.projects/AND
+w1771524967
+8D:/modelsim.projects/AND/AND_GATE.v
+FD:/modelsim.projects/AND/AND_GATE.v
+L0 2
+Z2 OV;L;10.5b;63
+r1
+!s85 0
+31
+!s108 1772137924.000000
+!s107 D:/modelsim.projects/AND/AND_GATE.v|
+!s90 -reportprogress|300|-work|work|-stats=none|D:/modelsim.projects/AND/AND_GATE.v|
+!i113 1
+Z3 o-work work
+Z4 tCvgOpt 0
+n@a@n@d_@g@a@t@e
+vAND_GATE_TB
+!s110 1772137925
+!i10b 1
+!s100 kW7kbo`CC3>K9T=oB=N3Q0
+I?CD8VV?@_OamGf:f3^PCl1
+R0
+R1
+w1772137911
+8D:/modelsim.projects/AND/AND_GATE_TB.v
+FD:/modelsim.projects/AND/AND_GATE_TB.v
+L0 1
+R2
+r1
+!s85 0
+31
+!s108 1772137925.000000
+!s107 D:/modelsim.projects/AND/AND_GATE_TB.v|
+!s90 -reportprogress|300|-work|work|-stats=none|D:/modelsim.projects/AND/AND_GATE_TB.v|
+!i113 1
+R3
+R4
+n@a@n@d_@g@a@t@e_@t@b

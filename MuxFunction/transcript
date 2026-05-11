@@ -1,0 +1,9 @@
+# vsim -voptargs="+acc" work.test_tb_Mux_Function 
+# Start time: 04:29:29 on Mar 15,2026
+# ** Error: (vsim-3170) Could not find 'test_tb_Mux_Function'.
+#         Searched libraries:
+#             D:/modelsim.projects/MuxFunction/work
+# Error loading design
+# End time: 04:29:30 on Mar 15,2026, Elapsed time: 0:00:01
+# Errors: 1, Warnings: 0
+

@@ -1,0 +1,15 @@
+D:/modelsim.projects/BinaryMultiplier/Multiplier_2bit.v {1 {vlog -work work -stats=none D:/modelsim.projects/BinaryMultiplier/Multiplier_2bit.v
+Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+-- Compiling module Multiplier_2bit
+
+Top level modules:
+	Multiplier_2bit
+
+} {} {}} D:/modelsim.projects/BinaryMultiplier/tb_Multiplier_2bit.v {1 {vlog -work work -stats=none D:/modelsim.projects/BinaryMultiplier/tb_Multiplier_2bit.v
+Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+-- Compiling module tb_Multiplier
+
+Top level modules:
+	tb_Multiplier
+
+} {} {}}

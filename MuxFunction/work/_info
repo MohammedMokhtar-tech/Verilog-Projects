@@ -1,0 +1,54 @@
+m255
+K4
+z2
+13
+!s112 1.1
+!i10d 8192
+!i10e 25
+!i10f 100
+cModel Technology
+Z0 dD:/modelsim.projects/MuxFunction
+vMux_Function
+Z1 !s110 1773542362
+!i10b 1
+!s100 ?621[_LfVG^=Mm<30P???3
+IdH?Y303Q;l6A:2XzDjO8X1
+Z2 VDg1SIo80bB@j0V0VzS_@n1
+R0
+w1773538960
+8D:/modelsim.projects/MuxFunction/Mux_Function.v
+FD:/modelsim.projects/MuxFunction/Mux_Function.v
+L0 1
+Z3 OV;L;10.5b;63
+r1
+!s85 0
+31
+Z4 !s108 1773542362.000000
+!s107 D:/modelsim.projects/MuxFunction/Mux_Function.v|
+!s90 -reportprogress|300|-work|work|-stats=none|D:/modelsim.projects/MuxFunction/Mux_Function.v|
+!i113 1
+Z5 o-work work
+Z6 tCvgOpt 0
+n@mux_@function
+vtb_Mux_Function
+R1
+!i10b 1
+!s100 To0NVF@oT=SMAdcd>0;i42
+I;oR[QPR]BEgjkAO;c74gZ2
+R2
+R0
+w1773542349
+8D:/modelsim.projects/MuxFunction/tb_Mux_Function.v
+FD:/modelsim.projects/MuxFunction/tb_Mux_Function.v
+L0 1
+R3
+r1
+!s85 0
+31
+R4
+!s107 D:/modelsim.projects/MuxFunction/tb_Mux_Function.v|
+!s90 -reportprogress|300|-work|work|-stats=none|D:/modelsim.projects/MuxFunction/tb_Mux_Function.v|
+!i113 1
+R5
+R6
+ntb_@mux_@function

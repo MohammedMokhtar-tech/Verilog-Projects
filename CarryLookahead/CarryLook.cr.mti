@@ -1,0 +1,22 @@
+D:/modelsim.projects/CarryLookahead/CLA_4bit.v {1 {vlog -work work -stats=none D:/modelsim.projects/CarryLookahead/CLA_4bit.v
+Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+-- Compiling module CLA_4bit
+
+Top level modules:
+	CLA_4bit
+
+} {} {}} D:/modelsim.projects/CarryLookahead/CLG.v {1 {vlog -work work -stats=none D:/modelsim.projects/CarryLookahead/CLG.v
+Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+-- Compiling module CLG
+
+Top level modules:
+	CLG
+
+} {} {}} D:/modelsim.projects/CarryLookahead/tb_CLA_4bit.v {1 {vlog -work work -stats=none D:/modelsim.projects/CarryLookahead/tb_CLA_4bit.v
+Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+-- Compiling module tb_CLA_4bit
+
+Top level modules:
+	tb_CLA_4bit
+
+} {} {}}

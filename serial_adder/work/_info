@@ -1,0 +1,92 @@
+m255
+K4
+z2
+13
+!s112 1.1
+!i10d 8192
+!i10e 25
+!i10f 100
+cModel Technology
+Z0 dD:/modelsim.projects/serial_adder
+vDFF
+Z1 !s110 1778493006
+!i10b 1
+!s100 19e3Kc6@2lhc0TE5^Ijfi0
+I_T3mzjjT76o;eBdZcZciN1
+Z2 VDg1SIo80bB@j0V0VzS_@n1
+R0
+Z3 w1778492675
+Z4 8serial_adder.v
+Z5 Fserial_adder.v
+L0 8
+Z6 OV;L;10.5b;63
+r1
+!s85 0
+31
+Z7 !s108 1778493005.000000
+Z8 !s107 serial_adder_tb.v|serial_adder.v|
+Z9 !s90 serial_adder.v|serial_adder_tb.v|
+!i113 1
+Z10 tCvgOpt 0
+n@d@f@f
+vFA
+R1
+!i10b 1
+!s100 O:FXiid;<P`CB=?7?VTVf2
+Ia7EV=;Ij[7zb[HI1MZ6Vk1
+R2
+R0
+R3
+R4
+R5
+L0 2
+R6
+r1
+!s85 0
+31
+R7
+R8
+R9
+!i113 1
+R10
+n@f@a
+vserial_adder
+R1
+!i10b 1
+!s100 FG6VZEhYeOJHR@K<EzM]@1
+I[:MiOSXbHMT5MfYXz]D7g3
+R2
+R0
+R3
+R4
+R5
+L0 16
+R6
+r1
+!s85 0
+31
+R7
+R8
+R9
+!i113 1
+R10
+vserial_adder_tb
+R1
+!i10b 1
+!s100 =1^KFcBDc6V52e?b>MZV]2
+IiacA<nD>_a5ed]:Wi:74F3
+R2
+R0
+w1778487505
+8serial_adder_tb.v
+Fserial_adder_tb.v
+L0 2
+R6
+r1
+!s85 0
+31
+R7
+R8
+R9
+!i113 1
+R10

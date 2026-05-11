@@ -1,0 +1,24 @@
+# vsim -do "add wave -r /*; run -all" tb_binary_counter 
+# Start time: 23:21:15 on Mar 28,2026
+# Loading work.tb_binary_counter
+# Loading work.binary_counter
+# add wave -r /*
+#  run -all
+# Time=                   0 | Reset=1 Count_A=0 (000)
+# Time=                  12 | Reset=0 Count_A=0 (000)
+# Time=                  15 | Reset=0 Count_A=1 (001)
+# Time=                  25 | Reset=0 Count_A=2 (010)
+# Time=                  35 | Reset=0 Count_A=3 (011)
+# Time=                  45 | Reset=0 Count_A=4 (100)
+# Time=                  55 | Reset=0 Count_A=5 (101)
+# Time=                  65 | Reset=0 Count_A=6 (110)
+# Time=                  75 | Reset=0 Count_A=7 (111)
+# Time=                  85 | Reset=0 Count_A=0 (000)
+# Time=                  95 | Reset=0 Count_A=1 (001)
+# Time=                 105 | Reset=0 Count_A=2 (010)
+# ** Note: $finish    : tb_binary_counter.v(18)
+#    Time: 112 ps  Iteration: 0  Instance: /tb_binary_counter
+# 1
+# Break in Module tb_binary_counter at tb_binary_counter.v line 18
+# End time: 23:22:50 on Mar 28,2026, Elapsed time: 0:01:35
+# Errors: 0, Warnings: 0

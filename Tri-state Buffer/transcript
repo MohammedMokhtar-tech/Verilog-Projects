@@ -1,0 +1,55 @@
+# vsim work.Tri_state_Buffer_TB 
+# Start time: 16:54:38 on Mar 14,2026
+# ** Error: (vsim-3170) Could not find 'Tri_state_Buffer_TB'.
+#         Searched libraries:
+#             D:/modelsim.projects/Tri-state Buffer/work
+# Error loading design
+# End time: 16:54:39 on Mar 14,2026, Elapsed time: 0:00:01
+# Errors: 1, Warnings: 0
+vlog "8-bit Tri-state Buffer.v"
+# Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+# Start time: 16:57:42 on Mar 14,2026
+# vlog -reportprogress 300 8-bit Tri-state Buffer.v 
+# ** Error: (vlog-7) Failed to open design unit file "8-bit Tri-state Buffer.v" in read mode.
+# No such file or directory. (errno = ENOENT)
+# End time: 16:57:42 on Mar 14,2026, Elapsed time: 0:00:00
+# Errors: 1, Warnings: 0
+# C:/intelFPGA/18.1/modelsim_ase/win32aloem/vlog failed.
+vlog Tri_state_Buffer_TB.v
+# Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+# Start time: 16:57:42 on Mar 14,2026
+# vlog -reportprogress 300 Tri_state_Buffer_TB.v 
+# -- Compiling module test_tri_state_switch_8_bit
+# 
+# Top level modules:
+# 	test_tri_state_switch_8_bit
+# End time: 16:57:42 on Mar 14,2026, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+vsim -voptargs=+acc work.test_tri_state_switch_8_bit
+# vsim -voptargs="+acc" work.test_tri_state_switch_8_bit 
+# Start time: 16:57:55 on Mar 14,2026
+# Loading work.test_tri_state_switch_8_bit
+# Loading work.tri_state_switch_8_bit
+run -all
+# ** Note: $stop    : Tri_state_Buffer_TB.v(30)
+#    Time: 1600 ns  Iteration: 0  Instance: /test_tri_state_switch_8_bit
+# Break in Module test_tri_state_switch_8_bit at Tri_state_Buffer_TB.v line 30
+add wave -position end  sim:/test_tri_state_switch_8_bit/out_path
+add wave -position end  sim:/test_tri_state_switch_8_bit/in_path
+add wave -position end  sim:/test_tri_state_switch_8_bit/en
+run -all
+run -all
+restart -f
+add wave -r /*
+restart -f
+add wave -r /*
+run -all
+# GetModuleFileName: The specified module could not be found.
+# 
+# 
+# ** Note: $stop    : Tri_state_Buffer_TB.v(30)
+#    Time: 1600 ns  Iteration: 0  Instance: /test_tri_state_switch_8_bit
+# Break in Module test_tri_state_switch_8_bit at Tri_state_Buffer_TB.v line 30
+quit -sim
+# End time: 17:08:44 on Mar 14,2026, Elapsed time: 0:10:49
+# Errors: 0, Warnings: 0

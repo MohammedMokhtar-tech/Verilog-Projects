@@ -1,0 +1,14 @@
+# vsim -do "add wave -position insertpoint sim:/three_decade_counter_tb/*; run -all" work.three_decade_counter_tb 
+# Start time: 14:24:24 on May 11,2026
+# Loading work.three_decade_counter_tb
+# Loading work.three_decade_counter
+# Loading work.bcd_ripple_counter
+# Loading work.jk_ff
+# add wave -position insertpoint sim:/three_decade_counter_tb/*
+#  run -all
+# Current Count:  6 5 4
+# ** Note: $stop    : three_decade_counter_tb.v(23)
+#    Time: 505 ns  Iteration: 0  Instance: /three_decade_counter_tb
+# Break in Module three_decade_counter_tb at three_decade_counter_tb.v line 23
+# End time: 14:33:43 on May 11,2026, Elapsed time: 0:09:19
+# Errors: 0, Warnings: 0

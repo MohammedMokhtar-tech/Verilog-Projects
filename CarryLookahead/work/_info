@@ -1,0 +1,76 @@
+m255
+K4
+z2
+13
+!s112 1.1
+!i10d 8192
+!i10e 25
+!i10f 100
+cModel Technology
+dD:/modelsim.projects/MuxFunction
+vCLA_4bit
+Z0 !s110 1773543162
+!i10b 1
+!s100 IG_IO^]YACMzDQFTSlm0R3
+Il?ACU@P[8`TGaW?JN=GJA0
+Z1 VDg1SIo80bB@j0V0VzS_@n1
+Z2 dD:/modelsim.projects/CarryLookahead
+w1773539299
+8D:/modelsim.projects/CarryLookahead/CLA_4bit.v
+FD:/modelsim.projects/CarryLookahead/CLA_4bit.v
+L0 1
+Z3 OV;L;10.5b;63
+r1
+!s85 0
+31
+Z4 !s108 1773543161.000000
+!s107 D:/modelsim.projects/CarryLookahead/CLA_4bit.v|
+!s90 -reportprogress|300|-work|work|-stats=none|D:/modelsim.projects/CarryLookahead/CLA_4bit.v|
+!i113 1
+Z5 o-work work
+Z6 tCvgOpt 0
+n@c@l@a_4bit
+vCLG
+!s110 1773543161
+!i10b 1
+!s100 m<aJOA20gVS<V;lO1jzGe3
+IcD:Gm?F?iK5`Fmol5Gg9<3
+R1
+R2
+w1773539202
+8D:/modelsim.projects/CarryLookahead/CLG.v
+FD:/modelsim.projects/CarryLookahead/CLG.v
+L0 1
+R3
+r1
+!s85 0
+31
+R4
+!s107 D:/modelsim.projects/CarryLookahead/CLG.v|
+!s90 -reportprogress|300|-work|work|-stats=none|D:/modelsim.projects/CarryLookahead/CLG.v|
+!i113 1
+R5
+R6
+n@c@l@g
+vtb_CLA_4bit
+R0
+!i10b 1
+!s100 G2UU8]mm`jaKOo]`n:CK[0
+I`@:KIE[WFA9Go`?TCk3cE0
+R1
+R2
+w1773543153
+8D:/modelsim.projects/CarryLookahead/tb_CLA_4bit.v
+FD:/modelsim.projects/CarryLookahead/tb_CLA_4bit.v
+L0 1
+R3
+r1
+!s85 0
+31
+!s108 1773543162.000000
+!s107 D:/modelsim.projects/CarryLookahead/tb_CLA_4bit.v|
+!s90 -reportprogress|300|-work|work|-stats=none|D:/modelsim.projects/CarryLookahead/tb_CLA_4bit.v|
+!i113 1
+R5
+R6
+ntb_@c@l@a_4bit

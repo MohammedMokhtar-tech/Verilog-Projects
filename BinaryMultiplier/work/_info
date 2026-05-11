@@ -1,0 +1,54 @@
+m255
+K4
+z2
+13
+!s112 1.1
+!i10d 8192
+!i10e 25
+!i10f 100
+cModel Technology
+dD:/modelsim.projects/CarryLookahead
+vMultiplier_2bit
+!s110 1773544880
+!i10b 1
+!s100 [m`hWKdWQG<F_>CeTf;n83
+Iz7=QA[8SJfj959S_[JVV71
+Z0 VDg1SIo80bB@j0V0VzS_@n1
+Z1 dD:/modelsim.projects/BinaryMultiplier
+w1773539503
+8D:/modelsim.projects/BinaryMultiplier/Multiplier_2bit.v
+FD:/modelsim.projects/BinaryMultiplier/Multiplier_2bit.v
+L0 1
+Z2 OV;L;10.5b;63
+r1
+!s85 0
+31
+!s108 1773544880.000000
+!s107 D:/modelsim.projects/BinaryMultiplier/Multiplier_2bit.v|
+!s90 -reportprogress|300|-work|work|-stats=none|D:/modelsim.projects/BinaryMultiplier/Multiplier_2bit.v|
+!i113 1
+Z3 o-work work
+Z4 tCvgOpt 0
+n@multiplier_2bit
+vtb_Multiplier
+!s110 1773544919
+!i10b 1
+!s100 O9b;Y<D3@PBZB8?_z>e_U2
+I:>gSR]Qi85=1XM<hiZmZ:1
+R0
+R1
+w1773544912
+8D:/modelsim.projects/BinaryMultiplier/tb_Multiplier_2bit.v
+FD:/modelsim.projects/BinaryMultiplier/tb_Multiplier_2bit.v
+L0 1
+R2
+r1
+!s85 0
+31
+!s108 1773544919.000000
+!s107 D:/modelsim.projects/BinaryMultiplier/tb_Multiplier_2bit.v|
+!s90 -reportprogress|300|-work|work|-stats=none|D:/modelsim.projects/BinaryMultiplier/tb_Multiplier_2bit.v|
+!i113 1
+R3
+R4
+ntb_@multiplier

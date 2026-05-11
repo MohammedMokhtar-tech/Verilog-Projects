@@ -1,0 +1,13 @@
+# vsim -do "add wave -position insertpoint sim:/univ_shift_reg_tb/*; run -all" work.univ_shift_reg_tb 
+# Start time: 13:29:25 on May 11,2026
+# Loading work.univ_shift_reg_tb
+# Loading work.univ_shift_reg
+# Loading work.mux4x1
+# Loading work.d_ff
+# add wave -position insertpoint sim:/univ_shift_reg_tb/*
+#  run -all
+# ** Note: $stop    : univ_shift_reg_tb.v(28)
+#    Time: 75 ns  Iteration: 0  Instance: /univ_shift_reg_tb
+# Break in Module univ_shift_reg_tb at univ_shift_reg_tb.v line 28
+# End time: 13:40:03 on May 11,2026, Elapsed time: 0:10:38
+# Errors: 0, Warnings: 0

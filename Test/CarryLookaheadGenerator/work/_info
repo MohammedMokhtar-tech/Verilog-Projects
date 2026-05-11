@@ -1,0 +1,31 @@
+m255
+K4
+z2
+13
+!s112 1.1
+!i10d 8192
+!i10e 25
+!i10f 100
+cModel Technology
+Z0 dD:/modelsim.projects/Test/CarryLookaheadGenerator
+vCarry_Look_ahead_Generator
+!s110 1774454482
+!i10b 1
+!s100 @9V65di53fMnZ5i6;K?HT1
+IN[3=iFchQVU4_DYE8O]=10
+VDg1SIo80bB@j0V0VzS_@n1
+R0
+w1774454215
+8carry_look.v
+Fcarry_look.v
+L0 1
+OV;L;10.5b;63
+r1
+!s85 0
+31
+!s108 1774454481.000000
+!s107 carry_look.v|
+!s90 carry_look.v|
+!i113 1
+tCvgOpt 0
+n@carry_@look_ahead_@generator

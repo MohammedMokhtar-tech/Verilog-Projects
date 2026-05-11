@@ -1,0 +1,15 @@
+{D:/modelsim.projects/Tri-state Buffer/Tri_state_Buffer_TB.v} {1 {vlog -work work -stats=none {D:/modelsim.projects/Tri-state Buffer/Tri_state_Buffer_TB.v}
+Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+-- Compiling module test_tri_state_switch_8_bit
+
+Top level modules:
+	test_tri_state_switch_8_bit
+
+} {} {}} {D:/modelsim.projects/Tri-state Buffer/8-bit Tri-state Buffer.v} {1 {vlog -work work -stats=none {D:/modelsim.projects/Tri-state Buffer/8-bit Tri-state Buffer.v}
+Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+-- Compiling module tri_state_switch_8_bit
+
+Top level modules:
+	tri_state_switch_8_bit
+
+} {} {}}
