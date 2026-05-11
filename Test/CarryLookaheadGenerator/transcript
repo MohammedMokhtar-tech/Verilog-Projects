@@ -1,8 +1,0 @@
-# vsim work Carry_Look_ahead_Generator 
-# Start time: 18:02:57 on Mar 25,2026
-# ** Error: (vsim-3170) Could not find 'work'.
-#         Searched libraries:
-#             D:/modelsim.projects/Test/CarryLookaheadGenerator/work
-# Error loading design
-# End time: 18:02:57 on Mar 25,2026, Elapsed time: 0:00:00
-# Errors: 1, Warnings: 0

@@ -1,9 +1,0 @@
-D:/modelsim.projects/AND/AND_GATE_TB.v {2 {vlog -work work -stats=none D:/modelsim.projects/AND/AND_GATE_TB.v
-Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
--- Compiling module AND_GATE_TB
-** Warning: D:/modelsim.projects/AND/AND_GATE_TB.v(16): (vlog-2283) Extra semicolon in $unit (global) scope.
-
-Top level modules:
-	AND_GATE_TB
-
-} {} {}}
